@@ -1,5 +1,3 @@
-# Supabase Integration
-
 ## Overview
 Supabase is used as the backend-as-a-service for authentication, database (PostgreSQL), authorization via RLS, and edge functions.
 

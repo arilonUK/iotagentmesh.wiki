@@ -1,0 +1,5 @@
+- Linting: ESLint + TypeScript strict mode
+- Formatting: Prettier
+- Directory naming: kebab-case
+- Hooks prefix: `use*`
+- Components: PascalCase

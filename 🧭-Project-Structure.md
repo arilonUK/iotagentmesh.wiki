@@ -1,6 +1,6 @@
 🧭 Project Structure
 
-.
+
 ├── public/               # Static assets
 ├── src/                  # Main source code
 │   ├── components/       # Shared React components
@@ -13,12 +13,8 @@
 
 🤝 Contributing
 
-Fork this repo
-
 Create a feature branch
-
 Write clear commits and tests
-
 Submit a PR
 
 📄 License

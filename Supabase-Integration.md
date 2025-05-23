@@ -1,9 +1,3 @@
-- `lib/supabaseClient.ts` initializes client
-- Auth: Supabase Email/Password with session storage
-- DB: Use client for `select`, `insert`, `rpc`
-- Edge Functions: Optional for custom business logic
-
-
 # Supabase Integration
 
 ## Overview

@@ -2,7 +2,7 @@
 
 
 ### 🏠 Main Pages
-- **[[Home](https://claude.ai/chat/API-Home.md)](Home.md)** - Project overview, key features, and quick start
+- **[[Home](https://claude.ai/chat/API-Home.md)](API-Home.md)** - Project overview, key features, and quick start
 - **[[Getting Started](https://claude.ai/chat/Getting-Started.md)](Getting-Started.md)** - Installation, setup, and first-time configuration
 - **[[Architecture Overview](https://claude.ai/chat/Architecture-Overview.md)](Architecture-Overview.md)** - System design, components, and data flow
 - **[[Configuration Guide](https://claude.ai/chat/Configuration-Guide.md)](Configuration-Guide.md)** - Environment setup, Supabase configuration, and settings

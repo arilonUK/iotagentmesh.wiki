@@ -27,7 +27,7 @@ This comprehensive API documentation suite is now **complete and ready for publi
 
 #### **⚡ Advanced Features**
 10. **[[Edge Functions API](https://claude.ai/chat/API-Edge-Functions.md)](API-Edge-Functions.md)** - Serverless compute and custom logic
-11. **[[Rate Limiting]](https://github.com/arilonUK/iotagentmesh/wiki/Rate-Limiting.md)](Rate-Limiting.md)** - Complete Rate Limiting documentation
+11. **[[Rate Limiting](https://github.com/arilonUK/iotagentmesh/wiki/Rate-Limiting.md)](Rate-Limiting.md)** - Complete Rate Limiting documentation
 ---
 
 ## 🎯 **KEY FEATURES OF THIS DOCUMENTATION**

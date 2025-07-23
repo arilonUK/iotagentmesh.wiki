@@ -1,15 +1,16 @@
 # IoT Agent Mesh - GitHub Wiki Structure
 
+## Proposed Wiki Navigation Structure
 
 ### 🏠 Main Pages
-- **[[Home](https://claude.ai/chat/API-Home.md)]API-Home** - Project overview, key features, and quick start
+- **[[Home](https://claude.ai/chat/Home.md)](Home.md)** - Project overview, key features, and quick start
 - **[[Getting Started](https://claude.ai/chat/Getting-Started.md)](Getting-Started.md)** - Installation, setup, and first-time configuration
 - **[[Architecture Overview](https://claude.ai/chat/Architecture-Overview.md)](Architecture-Overview.md)** - System design, components, and data flow
 - **[[Configuration Guide](https://claude.ai/chat/Configuration-Guide.md)](Configuration-Guide.md)** - Environment setup, Supabase configuration, and settings
 
 ### 📚 User Guide
-- **[[API-Users](https://claude.ai/chat/API-User.md)]API=User** - Organization setup, user roles, and permissions
-- **[[IoT Agent](https://claude.ai/chat/API-IoT-Agent.md)]API-IoT-Agent** - Adding, configuring, and managing IoT agents
+- **[[User Management](https://claude.ai/chat/User-Management.md)](User-Management.md)** - Organization setup, user roles, and permissions
+- **[[IoT Agent Management](https://claude.ai/chat/IoT-Agent-Management.md)](IoT-Agent-Management.md)** - Adding, configuring, and managing IoT agents
 - **[[Device Monitoring](https://claude.ai/chat/Device-Monitoring.md)](Device-Monitoring.md)** - Telemetry viewing, device status, and real-time monitoring
 - **[[Alerts & Automation](https://claude.ai/chat/Alerts-Automation.md)](Alerts-Automation.md)** - Setting up alerts, automations, and integrations
 
@@ -65,4 +66,4 @@
 ### Maintenance
 - Keep technical documentation in sync with code changes
 - Regular review of external links and dependencies
-- Version-specific documentation for breaking changes
+- Version-specific documentation for breaking changeses

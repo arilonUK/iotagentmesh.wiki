@@ -1,4 +1,4 @@
-# 📚 IoT Agent Mesh - Complete API Documentation
+# 📚 IoT Agent Mesh - API Documentation
 
 **Status**: ✅ **READY FOR PUBLICATION**  
 **Version**: 1.0  

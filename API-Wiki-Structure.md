@@ -2,7 +2,7 @@
 
 ## 🚀 API Overview Pages
 - **[[API Home](https://claude.ai/chat/API-Home.md)](API-Home.md)** - Complete API overview, authentication, and getting started
-- **[[Authentication](https://claude.ai/chat/API-Authentication.md)](API-Authentication.md)** - JWT tokens, API keys, and security implementation
+- **[[Authentication](https://github.com/arilonUK/iotagentmesh/wiki/Authentication)](API-Authentication.md)** - JWT tokens, API keys, and security implementation
 - **[[Rate Limiting](https://claude.ai/chat/API-Rate-Limiting.md)](API-Rate-Limiting.md)** - Request limits, throttling, and best practices
 - **[[Error Handling](https://claude.ai/chat/API-Error-Handling.md)](API-Error-Handling.md)** - Error codes, response formats, and troubleshooting
 

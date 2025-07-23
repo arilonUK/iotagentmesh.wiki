@@ -1,69 +1,119 @@
-# IoT Agent Mesh - GitHub Wiki Structure
+# IoT Agent Mesh - API Documentation Wiki Structure
 
-## Proposed Wiki Navigation Structure
+## 🚀 API Overview Pages
+- **[[API Home](https://claude.ai/chat/API-Home.md)](API-Home.md)** - Complete API overview, authentication, and getting started
+- **[[Authentication](https://claude.ai/chat/API-Authentication.md)](API-Authentication.md)** - JWT tokens, API keys, and security implementation
+- **[[Rate Limiting](https://claude.ai/chat/API-Rate-Limiting.md)](API-Rate-Limiting.md)** - Request limits, throttling, and best practices
+- **[[Error Handling](https://claude.ai/chat/API-Error-Handling.md)](API-Error-Handling.md)** - Error codes, response formats, and troubleshooting
 
-### 🏠 Main Pages
-- **[[Home](https://claude.ai/chat/Home.md)](Home.md)** - Project overview, key features, and quick start
-- **[[Getting Started](https://claude.ai/chat/Getting-Started.md)](Getting-Started.md)** - Installation, setup, and first-time configuration
-- **[[Architecture Overview](https://claude.ai/chat/Architecture-Overview.md)](Architecture-Overview.md)** - System design, components, and data flow
-- **[[Configuration Guide](https://claude.ai/chat/Configuration-Guide.md)](Configuration-Guide.md)** - Environment setup, Supabase configuration, and settings
+## 📋 Core Resources API
+- **[[Organizations API](https://claude.ai/chat/API-Organizations.md)](API-Organizations.md)** - Organization management endpoints
+- **[[Users API](https://claude.ai/chat/API-Users.md)](API-Users.md)** - User management and profile endpoints
+- **[[IoT Agents API](https://claude.ai/chat/API-IoT-Agents.md)](API-IoT-Agents.md)** - Device agent management and configuration
+- **[[Telemetry API](https://claude.ai/chat/API-Telemetry.md)](API-Telemetry.md)** - Real-time data ingestion and retrieval
+- **[[Alerts API](https://claude.ai/chat/API-Alerts.md)](API-Alerts.md)** - Alert rules, notifications, and management
 
-### 📚 User Guide
-- **[[User Management](https://claude.ai/chat/User-Management.md)](User-Management.md)** - Organization setup, user roles, and permissions
-- **[[IoT Agent Management](https://claude.ai/chat/IoT-Agent-Management.md)](IoT-Agent-Management.md)** - Adding, configuring, and managing IoT agents
-- **[[Device Monitoring](https://claude.ai/chat/Device-Monitoring.md)](Device-Monitoring.md)** - Telemetry viewing, device status, and real-time monitoring
-- **[[Alerts & Automation](https://claude.ai/chat/Alerts-Automation.md)](Alerts-Automation.md)** - Setting up alerts, automations, and integrations
+## 🔌 Integration APIs
+- **[[Webhooks API](https://claude.ai/chat/API-Webhooks.md)](API-Webhooks.md)** - Webhook configuration and event handling
+- **[[Edge Functions API](https://claude.ai/chat/API-Edge-Functions.md)](API-Edge-Functions.md)** - Custom serverless function endpoints
+- **[[Real-time API](https://claude.ai/chat/API-Realtime.md)](API-Realtime.md)** - WebSocket connections and subscriptions
+- **[[File Storage API](https://claude.ai/chat/API-File-Storage.md)](API-File-Storage.md)** - File upload, download, and management
 
-### 🔧 Developer Guide
-- **[[Development Setup](https://claude.ai/chat/Development-Setup.md)](Development-Setup.md)** - Local development environment setup
-- **[[API Documentation](https://claude.ai/chat/API-Documentation.md)](API-Documentation.md)** - Backend API endpoints and usage
-- **[[Frontend Components](https://claude.ai/chat/Frontend-Components.md)](Frontend-Components.md)** - React component library and UI patterns
-- **[[Database Schema](https://claude.ai/chat/Database-Schema.md)](Database-Schema.md)** - Supabase tables, relationships, and RLS policies
+## 📊 Analytics & Reporting
+- **[[Analytics API](https://claude.ai/chat/API-Analytics.md)](API-Analytics.md)** - Usage statistics and metrics
+- **[[Reports API](https://claude.ai/chat/API-Reports.md)](API-Reports.md)** - Generated reports and data exports
+- **[[Health Check API](https://claude.ai/chat/API-Health-Check.md)](API-Health-Check.md)** - System status and monitoring endpoints
 
-### 🚀 Deployment & Operations
-- **[[Deployment Guide](https://claude.ai/chat/Deployment-Guide.md)](Deployment-Guide.md)** - Production deployment strategies
-- **[[Environment Configuration](https://claude.ai/chat/Environment-Configuration.md)](Environment-Configuration.md)** - Production environment setup
-- **[[Monitoring & Logging](https://claude.ai/chat/Monitoring-Logging.md)](Monitoring-Logging.md)** - Application monitoring and troubleshooting
-- **[[Backup & Recovery](https://claude.ai/chat/Backup-Recovery.md)](Backup-Recovery.md)** - Data backup and disaster recovery
+## 🔧 Administrative APIs
+- **[[Configuration API](https://claude.ai/chat/API-Configuration.md)](API-Configuration.md)** - System configuration management
+- **[[Audit Logs API](https://claude.ai/chat/API-Audit-Logs.md)](API-Audit-Logs.md)** - Activity tracking and compliance
+- **[[Bulk Operations API](https://claude.ai/chat/API-Bulk-Operations.md)](API-Bulk-Operations.md)** - Batch processing and imports
 
-### 🔒 Security
-- **[[Security Overview](https://claude.ai/chat/Security-Overview.md)](Security-Overview.md)** - Security architecture and best practices
-- **[[Authentication & Authorization](https://claude.ai/chat/Auth-Guide.md)](Auth-Guide.md)** - Supabase Auth integration and RLS
-- **[[Data Privacy](https://claude.ai/chat/Data-Privacy.md)](Data-Privacy.md)** - GDPR compliance and data handling
+## 📖 Developer Resources
+- **[[SDKs & Libraries](https://claude.ai/chat/API-SDKs.md)](API-SDKs.md)** - Official client libraries and examples
+- **[[Code Examples](https://claude.ai/chat/API-Code-Examples.md)](API-Code-Examples.md)** - Implementation examples in multiple languages
+- **[[Postman Collection](https://claude.ai/chat/API-Postman.md)](API-Postman.md)** - Ready-to-use API collection
+- **[[OpenAPI Specification](https://claude.ai/chat/API-OpenAPI.md)](API-OpenAPI.md)** - Complete API specification
 
-### 🔗 Integration
-- **[[Third-party Integrations](https://claude.ai/chat/Third-party-Integrations.md)](Third-party-Integrations.md)** - External service integrations
-- **[[Webhook Configuration](https://claude.ai/chat/Webhook-Configuration.md)](Webhook-Configuration.md)** - Setting up webhooks and callbacks
-- **[[Custom Extensions](https://claude.ai/chat/Custom-Extensions.md)](Custom-Extensions.md)** - Building custom features and plugins
+## 🧪 Testing & Development
+- **[[Testing Guide](https://claude.ai/chat/API-Testing.md)](API-Testing.md)** - API testing strategies and tools
+- **[[Sandbox Environment](https://claude.ai/chat/API-Sandbox.md)](API-Sandbox.md)** - Development and testing environment
+- **[[Mock Data](https://claude.ai/chat/API-Mock-Data.md)](API-Mock-Data.md)** - Sample data for development and testing
 
-### 🛠️ Technical Reference
-- **[[Technology Stack](https://claude.ai/chat/Technology-Stack.md)](Technology-Stack.md)** - Detailed technology overview
-- **[[Code Standards](https://claude.ai/chat/Code-Standards.md)](Code-Standards.md)** - Coding conventions and best practices
-- **[[Testing Guide](https://claude.ai/chat/Testing-Guide.md)](Testing-Guide.md)** - Testing strategies and test writing
-- **[[Performance Optimization](https://claude.ai/chat/Performance-Optimization.md)](Performance-Optimization.md)** - Performance tuning and optimization
-
-### 📋 Appendices
-- **[[Troubleshooting](https://claude.ai/chat/Troubleshooting.md)](Troubleshooting.md)** - Common issues and solutions
-- **[[FAQ](https://claude.ai/chat/FAQ.md)](FAQ.md)** - Frequently asked questions
-- **[[Glossary](https://claude.ai/chat/Glossary.md)](Glossary.md)** - Technical terms and definitions
-- **[[Contributing](https://claude.ai/chat/Contributing.md)](Contributing.md)** - Contribution guidelines and process
-- **[[Changelog](https://claude.ai/chat/Changelog.md)](Changelog.md)** - Version history and release notes
+## 🚀 Advanced Topics
+- **[[Batch Processing](https://claude.ai/chat/API-Batch-Processing.md)](API-Batch-Processing.md)** - Large-scale data operations
+- **[[Custom Integrations](https://claude.ai/chat/API-Custom-Integrations.md)](API-Custom-Integrations.md)** - Building custom API integrations
+- **[[Performance Optimization](https://claude.ai/chat/API-Performance.md)](API-Performance.md)** - API performance best practices
+- **[[Migration Guide](https://claude.ai/chat/API-Migration.md)](API-Migration.md)** - API version migration information
 
 ---
 
-## Wiki Organization Notes
+## Navigation Structure
 
-### Page Relationships
-- **Home** → Getting Started → Architecture Overview (learning path)
-- **Development Setup** → API Documentation → Frontend Components (developer path)
-- **Configuration Guide** → Deployment Guide → Monitoring (operations path)
+### By Complexity Level
+- **Beginner**: API Home → Authentication → Organizations → Users
+- **Intermediate**: IoT Agents → Telemetry → Alerts → Webhooks
+- **Advanced**: Edge Functions → Real-time → Bulk Operations → Custom Integrations
 
-### Cross-References
-- Each page should include relevant cross-references to related topics
-- Use consistent navigation and "See Also" sections
-- Include code examples and practical implementation details
+### By Use Case
+- **Basic Setup**: Organizations → Users → Authentication
+- **Device Management**: IoT Agents → Telemetry → Alerts
+- **Integrations**: Webhooks → Edge Functions → Real-time
+- **Analytics**: Analytics → Reports → Audit Logs
 
-### Maintenance
-- Keep technical documentation in sync with code changes
-- Regular review of external links and dependencies
+### Cross-Reference Guidelines
+- Each API endpoint page should link to related endpoints
+- Include practical examples and use cases
+- Reference authentication requirements for each endpoint
+- Link to relevant SDKs and code examples
+
+## Documentation Standards
+
+### Endpoint Documentation Format
+```markdown
+## POST /api/v1/resource
+
+### Description
+Brief description of what this endpoint does.
+
+### Authentication
+Required authentication method and scope.
+
+### Parameters
+| Parameter | Type | Required | Description |
+|-----------|------|----------|-------------|
+
+### Request Body
+```json
+{
+  "example": "request"
+}
+```
+
+### Response
+```json
+{
+  "example": "response"
+}
+```
+
+### Error Responses
+Common error scenarios and codes.
+
+### Code Examples
+Examples in multiple programming languages.
+```
+
+### Consistency Requirements
+- Use consistent parameter naming conventions
+- Include comprehensive error handling examples
+- Provide both success and error response examples
+- Include rate limiting information where applicable
+- Reference related endpoints and resources
+
+## Maintenance Guidelines
+- Keep documentation synchronized with API changes
+- Regular review of code examples and links
+- Update rate limiting and authentication information
+- Maintain backward compatibility notes
 - Version-specific documentation for breaking changes

@@ -14,8 +14,8 @@ This comprehensive API documentation suite is now **complete and ready for publi
 
 #### **🏠 Core API Documentation**
 1. **[[API Wiki Structure](https://github.com/arilonUK/iotagentmesh/wiki/API-Wiki-Structure)](API-Wiki-Structure.md)** - Complete navigation and organization
-2. **[[API Home](https://github.com/arilonUK/iotagentmesh/wiki/API-Home.md)](API-Home)** - Main API overview and getting started guide
-3. **[[Authentication API](https://github.com/arilonUK/iotagentmesh/wiki/API-Authentication.md)](API-Authentication)** - JWT authentication, API keys, and security
+2. **[[API Home](https://github.com/arilonUK/iotagentmesh/wiki/API-Home](API-Home.md)** - Main API overview and getting started guide
+3. **[[Authentication API](https://github.com/arilonUK/iotagentmesh/wiki/API-Authentication)](API-Authentication.md)** - JWT authentication, API keys, and security
 4. **[[Error Handling](https://github.com/arilonUK/iotagentmesh/wiki/API-Error-Handling)](API-Error-Handling.md)** - Comprehensive error handling guide
 
 #### **📊 Resource APIs**

@@ -1,50 +1,50 @@
 # IoT Agent Mesh - API Documentation Wiki Structure
 
 ## 🚀 API Overview Pages
-- **[[API Home](https://claude.ai/chat/API-Home.md)](API-Home.md)** - Complete API overview, authentication, and getting started
+- **[[API Home](https://github.com/arilonUK/iotagentmesh/wiki/API-Home)](API-Home.md)** - Complete API overview, authentication, and getting started
 - **[[Authentication](https://github.com/arilonUK/iotagentmesh/wiki/Authentication)](API-Authentication.md)** - JWT tokens, API keys, and security implementation
-- **[[Rate Limiting](https://claude.ai/chat/API-Rate-Limiting.md)](API-Rate-Limiting.md)** - Request limits, throttling, and best practices
-- **[[Error Handling](https://claude.ai/chat/API-Error-Handling.md)](API-Error-Handling.md)** - Error codes, response formats, and troubleshooting
+- **[[Rate Limiting](https://github.com/arilonUK/iotagentmesh/wiki/API-Rate-Limiting.md)](API-Rate-Limiting.md)** - Request limits, throttling, and best practices
+- **[[Error Handling](https://github.com/arilonUK/iotagentmesh/wiki/API-Error-Handling.md)](API-Error-Handling.md)** - Error codes, response formats, and troubleshooting
 
 ## 📋 Core Resources API
-- **[[Organizations API](https://claude.ai/chat/API-Organizations.md)](API-Organizations.md)** - Organization management endpoints
-- **[[Users API](https://claude.ai/chat/API-Users.md)](API-Users.md)** - User management and profile endpoints
-- **[[IoT Agents API](https://claude.ai/chat/API-IoT-Agents.md)](API-IoT-Agents.md)** - Device agent management and configuration
-- **[[Telemetry API](https://claude.ai/chat/API-Telemetry.md)](API-Telemetry.md)** - Real-time data ingestion and retrieval
-- **[[Alerts API](https://claude.ai/chat/API-Alerts.md)](API-Alerts.md)** - Alert rules, notifications, and management
+- **[[Organizations API](https://github.com/arilonUK/iotagentmesh/wiki/API-Organizations.md)](API-Organizations.md)** - Organization management endpoints
+- **[[Users API](https://github.com/arilonUK/iotagentmesh/wiki/API-Users.md)](API-Users.md)** - User management and profile endpoints
+- **[[IoT Agents API](https://github.com/arilonUK/iotagentmesh/wiki/API-IoT-Agents.md)](API-IoT-Agents.md)** - Device agent management and configuration
+- **[[Telemetry API](https://github.com/arilonUK/iotagentmesh/wiki/API-Telemetry.md)](API-Telemetry.md)** - Real-time data ingestion and retrieval
+- **[[Alerts API](https://github.com/arilonUK/iotagentmesh/wiki/API-Alerts.md)](API-Alerts.md)** - Alert rules, notifications, and management
 
 ## 🔌 Integration APIs
-- **[[Webhooks API](https://claude.ai/chat/API-Webhooks.md)](API-Webhooks.md)** - Webhook configuration and event handling
-- **[[Edge Functions API](https://claude.ai/chat/API-Edge-Functions.md)](API-Edge-Functions.md)** - Custom serverless function endpoints
-- **[[Real-time API](https://claude.ai/chat/API-Realtime.md)](API-Realtime.md)** - WebSocket connections and subscriptions
-- **[[File Storage API](https://claude.ai/chat/API-File-Storage.md)](API-File-Storage.md)** - File upload, download, and management
+- **[[Webhooks API](https://github.com/arilonUK/iotagentmesh/wiki/API-Webhooks.md)](API-Webhooks.md)** - Webhook configuration and event handling
+- **[[Edge Functions API](https://github.com/arilonUK/iotagentmesh/wiki/API-Edge-Functions.md)](API-Edge-Functions.md)** - Custom serverless function endpoints
+- **[[Real-time API](https://github.com/arilonUK/iotagentmesh/wiki/API-Realtime.md)](API-Realtime.md)** - WebSocket connections and subscriptions
+- **[[File Storage API](https://github.com/arilonUK/iotagentmesh/wiki/API-File-Storage.md)](API-File-Storage.md)** - File upload, download, and management
 
 ## 📊 Analytics & Reporting
-- **[[Analytics API](https://claude.ai/chat/API-Analytics.md)](API-Analytics.md)** - Usage statistics and metrics
-- **[[Reports API](https://claude.ai/chat/API-Reports.md)](API-Reports.md)** - Generated reports and data exports
-- **[[Health Check API](https://claude.ai/chat/API-Health-Check.md)](API-Health-Check.md)** - System status and monitoring endpoints
+- **[[Analytics API](https://github.com/arilonUK/iotagentmesh/wiki/API-Analytics.md)](API-Analytics.md)** - Usage statistics and metrics
+- **[[Reports API](https://github.com/arilonUK/iotagentmesh/wiki/API-Reports.md)](API-Reports.md)** - Generated reports and data exports
+- **[[Health Check API](https://github.com/arilonUK/iotagentmesh/wiki/API-Health-Check.md)](API-Health-Check.md)** - System status and monitoring endpoints
 
 ## 🔧 Administrative APIs
-- **[[Configuration API](https://claude.ai/chat/API-Configuration.md)](API-Configuration.md)** - System configuration management
-- **[[Audit Logs API](https://claude.ai/chat/API-Audit-Logs.md)](API-Audit-Logs.md)** - Activity tracking and compliance
-- **[[Bulk Operations API](https://claude.ai/chat/API-Bulk-Operations.md)](API-Bulk-Operations.md)** - Batch processing and imports
+- **[[Configuration API](https://github.com/arilonUK/iotagentmesh/wiki/API-Configuration.md)](API-Configuration.md)** - System configuration management
+- **[[Audit Logs API](https://github.com/arilonUK/iotagentmesh/wiki/API-Audit-Logs.md)](API-Audit-Logs.md)** - Activity tracking and compliance
+- **[[Bulk Operations API](https://github.com/arilonUK/iotagentmesh/wiki/API-Bulk-Operations.md)](API-Bulk-Operations.md)** - Batch processing and imports
 
 ## 📖 Developer Resources
-- **[[SDKs & Libraries](https://claude.ai/chat/API-SDKs.md)](API-SDKs.md)** - Official client libraries and examples
-- **[[Code Examples](https://claude.ai/chat/API-Code-Examples.md)](API-Code-Examples.md)** - Implementation examples in multiple languages
-- **[[Postman Collection](https://claude.ai/chat/API-Postman.md)](API-Postman.md)** - Ready-to-use API collection
-- **[[OpenAPI Specification](https://claude.ai/chat/API-OpenAPI.md)](API-OpenAPI.md)** - Complete API specification
+- **[[SDKs & Libraries](https://github.com/arilonUK/iotagentmesh/wiki/API-SDKs.md)](API-SDKs.md)** - Official client libraries and examples
+- **[[Code Examples](https://github.com/arilonUK/iotagentmesh/wiki/API-Code-Examples.md)](API-Code-Examples.md)** - Implementation examples in multiple languages
+- **[[Postman Collection](https://github.com/arilonUK/iotagentmesh/wiki/API-Postman.md)](API-Postman.md)** - Ready-to-use API collection
+- **[[OpenAPI Specification](https://github.com/arilonUK/iotagentmesh/wiki/API-OpenAPI.md)](API-OpenAPI.md)** - Complete API specification
 
 ## 🧪 Testing & Development
-- **[[Testing Guide](https://claude.ai/chat/API-Testing.md)](API-Testing.md)** - API testing strategies and tools
-- **[[Sandbox Environment](https://claude.ai/chat/API-Sandbox.md)](API-Sandbox.md)** - Development and testing environment
-- **[[Mock Data](https://claude.ai/chat/API-Mock-Data.md)](API-Mock-Data.md)** - Sample data for development and testing
+- **[[Testing Guide](https://github.com/arilonUK/iotagentmesh/wiki/API-Testing.md)](API-Testing.md)** - API testing strategies and tools
+- **[[Sandbox Environment](https://github.com/arilonUK/iotagentmesh/wiki/API-Sandbox.md)](API-Sandbox.md)** - Development and testing environment
+- **[[Mock Data](https://github.com/arilonUK/iotagentmesh/wiki/API-Mock-Data.md)](API-Mock-Data.md)** - Sample data for development and testing
 
 ## 🚀 Advanced Topics
-- **[[Batch Processing](https://claude.ai/chat/API-Batch-Processing.md)](API-Batch-Processing.md)** - Large-scale data operations
-- **[[Custom Integrations](https://claude.ai/chat/API-Custom-Integrations.md)](API-Custom-Integrations.md)** - Building custom API integrations
-- **[[Performance Optimization](https://claude.ai/chat/API-Performance.md)](API-Performance.md)** - API performance best practices
-- **[[Migration Guide](https://claude.ai/chat/API-Migration.md)](API-Migration.md)** - API version migration information
+- **[[Batch Processing](https://github.com/arilonUK/iotagentmesh/wiki/API-Batch-Processing.md)](API-Batch-Processing.md)** - Large-scale data operations
+- **[[Custom Integrations](https://github.com/arilonUK/iotagentmesh/wiki/API-Custom-Integrations.md)](API-Custom-Integrations.md)** - Building custom API integrations
+- **[[Performance Optimization](https://github.com/arilonUK/iotagentmesh/wiki/API-Performance.md)](API-Performance.md)** - API performance best practices
+- **[[Migration Guide](https://github.com/arilonUK/iotagentmesh/wiki/API-Migration.md)](API-Migration.md)** - API version migration information
 
 ---
 

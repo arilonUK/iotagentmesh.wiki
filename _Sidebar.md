@@ -1,6 +1,4 @@
-# IoT Agent Mesh - GitHub Wiki Structure
-
-## Proposed Wiki Navigation Structure
+# IoT Agent Mesh -Wiki Structure
 
 ### 🏠 Main Pages
 - **[[Home](https://claude.ai/chat/Home.md)](Home.md)** - Project overview, key features, and quick start

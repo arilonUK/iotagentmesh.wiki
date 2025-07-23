@@ -8,8 +8,8 @@
 - **[[Configuration Guide](https://claude.ai/chat/Configuration-Guide.md)](Configuration-Guide.md)** - Environment setup, Supabase configuration, and settings
 
 ### 📚 User Guide
-- **[[User Management](https://claude.ai/chat/User-Management.md)](User-Management.md)** - Organization setup, user roles, and permissions
-- **[[IoT Agent Management](https://claude.ai/chat/IoT-Agent-Management.md)](IoT-Agent-Management.md)** - Adding, configuring, and managing IoT agents
+- **[[API-Users](https://claude.ai/chat/API-User.md)](API=User.md)** - Organization setup, user roles, and permissions
+- **[[IoT Agent](https://claude.ai/chat/API-IoT-Agent.md)](API-IoT-Agent.md)** - Adding, configuring, and managing IoT agents
 - **[[Device Monitoring](https://claude.ai/chat/Device-Monitoring.md)](Device-Monitoring.md)** - Telemetry viewing, device status, and real-time monitoring
 - **[[Alerts & Automation](https://claude.ai/chat/Alerts-Automation.md)](Alerts-Automation.md)** - Setting up alerts, automations, and integrations
 

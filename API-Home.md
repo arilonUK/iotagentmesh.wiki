@@ -13,20 +13,20 @@ This comprehensive API documentation suite is now **complete and ready for publi
 ### **📋 Documentation Structure**
 
 #### **🏠 Core API Documentation**
-1. **[[API Wiki Structure](https://claude.ai/chat/API-Wiki-Structure.md)](API-Wiki-Structure.md)** - Complete navigation and organization
-2. **[[API Home](https://claude.ai/chat/API-Home.md)](API-Home.md)** - Main API overview and getting started guide
-3. **[[Authentication API](https://claude.ai/chat/API-Authentication.md)](API-Authentication.md)** - JWT authentication, API keys, and security
-4. **[[Error Handling](https://claude.ai/chat/API-Error-Handling.md)](API-Error-Handling.md)** - Comprehensive error handling guide
+1. **[[API Wiki Structure](https://github.com/arilonUK/iotagentmesh/wiki/API-Wiki-Structure)](API-Wiki-Structure.md)** - Complete navigation and organization
+2. **[[API Home](https://github.com/arilonUK/iotagentmesh/wiki/API-Home.md)](API-Home)** - Main API overview and getting started guide
+3. **[[Authentication API](https://github.com/arilonUK/iotagentmesh/wiki/API-Authentication.md)](API-Authentication)** - JWT authentication, API keys, and security
+4. **[[Error Handling](https://github.com/arilonUK/iotagentmesh/wiki/API-Error-Handling)](API-Error-Handling.md)** - Comprehensive error handling guide
 
 #### **📊 Resource APIs**
-5. **[[Organizations API](https://claude.ai/chat/API-Organizations.md)](API-Organizations.md)** - Multi-tenant organization management
-6. **[[Users API](https://claude.ai/chat/API-Users.md)](API-Users.md)** - User management and role-based access control
-7. **[[IoT Agents API](https://claude.ai/chat/API-IoT-Agents.md)](API-IoT-Agents.md)** - Device agent management and configuration
-8. **[[Telemetry API](https://claude.ai/chat/API-Telemetry.md)](API-Telemetry.md)** - Time-series data ingestion and querying
-9. **[[Alerts API](https://claude.ai/chat/API-Alerts.md)](API-Alerts.md)** - Alert rules, notifications, and management
+5. **[[Organizations API](https://github.com/arilonUK/iotagentmesh/wiki/API-Organizations)](API-Organizations.md)** - Multi-tenant organization management
+6. **[[Users API](https://github.com/arilonUK/iotagentmesh/wiki/API-Users)](API-Users.md)** - User management and role-based access control
+7. **[[IoT Agents API](https://github.com/arilonUK/iotagentmesh/wiki/API-IoT-Agents)](API-IoT-Agents.md)** - Device agent management and configuration
+8. **[[Telemetry API](https://github.com/arilonUK/iotagentmesh/wiki/API-Telemetry)](API-Telemetry.md)** - Time-series data ingestion and querying
+9. **[[Alerts API](https://github.com/arilonUK/iotagentmesh/wiki/API-Alerts)](API-Alerts.md)** - Alert rules, notifications, and management
 
 #### **⚡ Advanced Features**
-10. **[[Edge Functions API](https://claude.ai/chat/API-Edge-Functions.md)](API-Edge-Functions.md)** - Serverless compute and custom logic
+10. **[[Edge Functions API](https://github.com/arilonUK/iotagentmesh/wiki/API-Edge-Functions)](API-Edge-Functions.md)** - Serverless compute and custom logic
 11. **[[Rate Limiting](https://github.com/arilonUK/iotagentmesh/wiki/Rate-Limiting)](Rate-Limiting.md)** - Complete Rate Limiting documentation
 ---
 

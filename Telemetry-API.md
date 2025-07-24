@@ -195,7 +195,213 @@ console.log('Aggregated data:', response.data.data)
     }
   },
   "insights": [
-    "Temperature shows strong daily seasonality with peak at
+    "Temperature shows strong daily seasonality with peak at 2:30 PM",
+    "Strong negative correlation between temperature and humidity",
+    "2 high-severity anomalies detected requiring investigation"
+  ],
+  "computed_at": "2024-07-23T17:00:00Z"
+}
+</code></pre>
+<hr>
+<h2>Machine Learning Integration</h2>
+<h3>Anomaly Detection</h3>
+<p>Advanced anomaly detection using multiple algorithms.</p>
+<pre><code class="language-http">POST /functions/v1/telemetry-anomaly-detection
+</code></pre>
+<h4>Request Body</h4>
+<pre><code class="language-json">{
+  "agent_id": "agent_01H8K2M3N4P5Q6R7S8T9U0V1W2",
+  "detection_config": {
+    "method": "ensemble",
+    "algorithms": [
+      {
+        "type": "isolation_forest",
+        "parameters": {
+          "contamination": 0.1,
+          "n_estimators": 100,
+          "max_samples": "auto"
+        },
+        "weight": 0.4
+      },
+      {
+        "type": "one_class_svm",
+        "parameters": {
+          "nu": 0.05,
+          "kernel": "rbf",
+          "gamma": "scale"
+        },
+        "weight": 0.3
+      },
+      {
+        "type": "statistical_outlier",
+        "parameters": {
+          "method": "modified_z_score",
+          "threshold": 3.5,
+          "window_size": 100
+        },
+        "weight": 0.3
+      }
+    ]
+  },
+  "features": ["temperature", "humidity", "pressure", "battery_level"],
+  "training_config": {
+    "training_period": "30d",
+    "validation_split": 0.2,
+    "auto_retrain": true,
+    "retrain_interval": "7d"
+  },
+  "detection_settings": {
+    "sensitivity": "medium",
+    "real_time": true,
+    "batch_size": 100,
+    "alert_threshold": 0.8,
+    "min_anomaly_duration": "5m"
+  }
+}
+</code></pre>
+<h4>Response</h4>
+<pre><code class="language-json">{
+  "detector_id": "ad_01H8K3L4M5N6O7P8Q9R0S1T2U3V4",
+  "agent_id": "agent_01H8K2M3N4P5Q6R7S8T9U0V1W2",
+  "status": "active",
+  "model_performance": {
+    "training_samples": 43200,
+    "validation_accuracy": 0.94,
+    "precision": 0.89,
+    "recall": 0.91,
+    "f1_score": 0.90,
+    "false_positive_rate": 0.05
+  },
+  "recent_detections": [
+    {
+      "detection_id": "det_01H8K3L4M5N6O7P8Q9R0S1T2U3V4",
+      "timestamp": "2024-07-23T16:30:00Z",
+      "anomaly_score": 0.87,
+      "severity": "high",
+      "affected_features": {
+        "temperature": {"score": 0.92, "deviation": "+3.2σ"},
+        "pressure": {"score": 0.78, "deviation": "+2.8σ"}
+      },
+      "description": "Temperature and pressure values significantly outside normal operational range",
+      "recommended_actions": [
+        "Check sensor calibration",
+        "Inspect equipment for overheating",
+        "Verify environmental conditions"
+      ]
+    }
+  ],
+  "real_time_config": {
+    "enabled": true,
+    "processing_latency_ms": 150,
+    "throughput": "1000 points/second"
+  },
+  "next_retrain": "2024-07-30T17:00:00Z"
+}
+</code></pre>
+<hr>
+<h3>Predictive Maintenance</h3>
+<p>Implement predictive maintenance using machine learning models.</p>
+<pre><code class="language-http">POST /functions/v1/telemetry-predictive-maintenance
+</code></pre>
+<h4>Request Body</h4>
+<pre><code class="language-json">{
+  "agent_id": "agent_01H8K2M3N4P5Q6R7S8T9U0V1W2",
+  "maintenance_config": {
+    "equipment_type": "industrial_pump",
+    "model_type": "random_forest",
+    "features": [
+      "temperature", "vibration", "pressure", 
+      "operating_hours", "power_consumption"
+    ],
+    "target_failures": [
+      "bearing_failure", "seal_degradation", 
+      "motor_overheating", "impeller_wear"
+    ]
+  },
+  "training_data": {
+    "historical_period": "180d",
+    "failure_events": [
+      {
+        "timestamp": "2024-05-15T10:30:00Z",
+        "failure_type": "bearing_failure",
+        "downtime_hours": 8,
+        "repair_cost": 2500,
+        "leading_indicators": [
+          {"feature": "vibration", "threshold_exceeded": "7d_before"},
+          {"feature": "temperature", "anomaly_detected": "3d_before"}
+        ]
+      }
+    ]
+  },
+  "prediction_config": {
+    "horizon": "30d",
+    "confidence_level": 0.9,
+    "alert_thresholds": {
+      "low_risk": 0.3,
+      "medium_risk": 0.6,
+      "high_risk": 0.8,
+      "critical_risk": 0.95
+    }
+  }
+}
+</code></pre>
+<h4>Response</h4>
+<pre><code class="language-json">{
+  "model_id": "pm_01H8K3L4M5N6O7P8Q9R0S1T2U3V4",
+  "agent_id": "agent_01H8K2M3N4P5Q6R7S8T9U0V1W2",
+  "model_performance": {
+    "accuracy": 0.89,
+    "precision": 0.85,
+    "recall": 0.92,
+    "f1_score": 0.88,
+    "feature_importance": {
+      "operating_hours": 0.35,
+      "vibration": 0.28,
+      "temperature": 0.22,
+      "pressure": 0.10,
+      "power_consumption": 0.05
+    }
+  },
+  "current_prediction": {
+    "overall_risk_score": 0.23,
+    "risk_level": "low",
+    "failure_probabilities": {
+      "bearing_failure": 0.18,
+      "seal_degradation": 0.12,
+      "motor_overheating": 0.08,
+      "impeller_wear": 0.15
+    },
+    "estimated_time_to_failure": {
+      "most_likely": "45d",
+      "confidence_interval": ["35d", "60d"]
+    }
+  },
+  "recommendations": {
+    "immediate_actions": [],
+    "near_term_actions": [
+      {
+        "action": "schedule_inspection",
+        "timeline": "within_30d",
+        "priority": "medium",
+        "estimated_cost": 200
+      }
+    ],
+    "maintenance_optimization": {
+      "suggested_interval": "60d",
+      "cost_savings_annual": 3500,
+      "downtime_reduction": "40%"
+    }
+  }
+}
+</code></pre>
+<hr>
+<h3>Time-Series Forecasting</h3>
+<p>Generate forecasts based on historical telemetry data.</p>
+<pre><code class="language-http">POST /functions/v1/telemetry-forecast
+</code></pre>
+<h4>Request Body</h4>
+<pre><code class="language-json">{
+  "agent_id": "agent_01H8K2M3N4P5Q6R7S8
 </code></pre>
 </body></html><!--EndFragment-->
 </body>
